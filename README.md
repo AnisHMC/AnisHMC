@@ -1,5 +1,5 @@
 // English version ( Version Française en bas ! )
-# Hi, I'm Anis 👋
+# Hi, I'm Anis 
 
 I'm a software engineer focused on **C++ development**, with hands-on experience in:
 - **Simulation and developement** in my 2 year Apprenticeship at Akkodis
